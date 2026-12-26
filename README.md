@@ -6,7 +6,7 @@
 
 > **Open-source Go CLI that audits how often your brand is cited across ChatGPT, Claude, Gemini, Perplexity (and any OpenAI-compatible LLM).** One YAML config, one binary, two reports (JSON + standalone HTML).
 
-Companion articles: [GEO vs SEO — citaciones en LLMs](https://numoru.com/en/contributions/geo-vs-seo-citaciones-llms) · [Auditar si ChatGPT cita tu marca](https://numoru.com/en/contributions/auditoria-citaciones-llms-go).
+Companion articles: [GEO vs SEO — citaciones en LLMs](https://numoru.com/en/contributions/geo-vs-seo-citaciones-llms) · [The open-source tool: geo-audit](https://numoru.com/en/contributions/geo-vs-seo-citaciones-llms#geo-audit-tool).
 
 ---
 
